@@ -111,6 +111,24 @@ export const useModulos = () => {
     ]
   },
   {
+    icono: "pi pi-briefcase",
+    nombre: "Operaciones",
+    visible: false,
+    permission: "view_operations",
+    stepByStep: false,
+    deploy: false,
+    submodulos: [
+      {
+        icono: "pi pi-file-import",
+        nombre: "Cargue de OPs",
+        ruta: "/operaciones/ordenProduccion",
+        visible: false,
+        permission: "view_upload_OP",
+        stepByStep: false,
+      },
+    ],
+  },
+  {
     icono: "pi pi-cog",
     nombre: "Administración",
     visible: false,
